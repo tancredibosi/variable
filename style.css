@@ -1,0 +1,37 @@
+/* Money Tracker - Custom Styles */
+
+/* Metric cards styling */
+.metric-card {
+    background-color: #6f2cdc;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stMetric {
+    background-color: #950aff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Keep sidebar close button visible when scrolling */
+section[data-testid="stSidebar"] > div:first-child {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #950aff;
+    padding-bottom: 1rem;
+}
+
+/* Optional: Improve overall app styling */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Make charts more responsive */
+.stPlotlyChart {
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
